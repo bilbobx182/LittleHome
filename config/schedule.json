@@ -1,0 +1,13 @@
+{
+  "chores": [
+    {"name": "Dishes", "frequency": "Recurring", "days": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"], "assignments": {"monday": "CIARAN", "tuesday": "MARY", "wednesday": "CIARAN", "thursday": "MARY", "friday": "CIARAN", "saturday": "MARY", "sunday": "CIARAN"}},
+    {"name": "Clothes", "frequency": "Recurring", "days": ["monday", "wednesday", "friday", "sunday"], "assignments": {"monday": "MARY", "wednesday": "CIARAN", "friday": "MARY", "sunday": "CIARAN"}},
+    {"name": "Bedsheet", "frequency": "Weekly", "days": ["sunday"], "assignments": {"sunday": "MARY"}},
+    {"name": "Cooking", "frequency": "3× per week / person", "per_person_weekly_target": 3, "days": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday"], "assignments": {"monday": "CIARAN", "tuesday": "MARY", "wednesday": "CIARAN", "thursday": "MARY", "friday": "CIARAN", "saturday": "MARY"}},
+    {"name": "Cleaning bathroom", "frequency": "Recurring", "days": ["saturday"], "assignments": {"saturday": "CIARAN"}},
+    {"name": "Cleaning living room", "frequency": "Recurring", "days": ["thursday"], "assignments": {"thursday": "CIARAN"}},
+    {"name": "Cleaning hallway", "frequency": "Recurring", "days": ["friday"], "assignments": {"friday": "MARY"}},
+    {"name": "Cleaning kitchen", "frequency": "Recurring", "days": ["sunday"], "assignments": {"sunday": "CIARAN"}},
+    {"name": "Dishwasher", "frequency": "Recurring", "days": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"], "assignments": {"monday": "MARY", "tuesday": "CIARAN", "wednesday": "MARY", "thursday": "CIARAN", "friday": "MARY", "saturday": "CIARAN", "sunday": "MARY"}}
+  ]
+}

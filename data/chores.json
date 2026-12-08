@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "weeks": {
+    "2026-12-07": {
+      "tasks": [
+        {
+          "id": "2026-12-07:dishes",
+          "chore": "Dishes",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-07",
+          "completed_at": "2026-12-08T21:47:24.162002+00:00",
+          "completed_by": "CIARAN"
+        },
+        {
+          "id": "2026-12-08:dishes",
+          "chore": "Dishes",
+          "frequency": "Recurring",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-08",
+          "completed_at": "2026-12-08T21:47:31.062350+00:00",
+          "completed_by": "MARY"
+        },
+        {
+          "id": "2026-12-09:dishes",
+          "chore": "Dishes",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-09",
+          "completed_at": "2026-12-08T21:47:18.211863+00:00",
+          "completed_by": "CIARAN"
+        },
+        {
+          "id": "2026-12-10:dishes",
+          "chore": "Dishes",
+          "frequency": "Recurring",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-10",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-11:dishes",
+          "chore": "Dishes",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-11",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-12:dishes",
+          "chore": "Dishes",
+          "frequency": "Recurring",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-12",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-13:dishes",
+          "chore": "Dishes",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-13",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-07:clothes",
+          "chore": "Clothes",
+          "frequency": "Recurring",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-07",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-09:clothes",
+          "chore": "Clothes",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-09",
+          "completed_at": "2026-12-08T21:47:16.361720+00:00",
+          "completed_by": "CIARAN"
+        },
+        {
+          "id": "2026-12-11:clothes",
+          "chore": "Clothes",
+          "frequency": "Recurring",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-11",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-13:clothes",
+          "chore": "Clothes",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-13",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-13:bedsheet",
+          "chore": "Bedsheet",
+          "frequency": "Weekly",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-13",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-07:cooking",
+          "chore": "Cooking",
+          "frequency": "3× per week / person",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-07",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-08:cooking",
+          "chore": "Cooking",
+          "frequency": "3× per week / person",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-08",
+          "completed_at": "2026-12-08T21:47:29.738594+00:00",
+          "completed_by": "MARY"
+        },
+        {
+          "id": "2026-12-09:cooking",
+          "chore": "Cooking",
+          "frequency": "3× per week / person",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-09",
+          "completed_at": "2026-12-08T21:47:17.515831+00:00",
+          "completed_by": "CIARAN"
+        },
+        {
+          "id": "2026-12-10:cooking",
+          "chore": "Cooking",
+          "frequency": "3× per week / person",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-10",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-11:cooking",
+          "chore": "Cooking",
+          "frequency": "3× per week / person",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-11",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-12:cooking",
+          "chore": "Cooking",
+          "frequency": "3× per week / person",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-12",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-12:cleaning-bathroom",
+          "chore": "Cleaning bathroom",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-12",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-10:cleaning-living-room",
+          "chore": "Cleaning living room",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-10",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-11:cleaning-hallway",
+          "chore": "Cleaning hallway",
+          "frequency": "Recurring",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-11",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-13:cleaning-kitchen",
+          "chore": "Cleaning kitchen",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-13",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-07:dishwasher",
+          "chore": "Dishwasher",
+          "frequency": "Recurring",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-07",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-08:dishwasher",
+          "chore": "Dishwasher",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-08",
+          "completed_at": "2026-12-08T21:47:06.260072+00:00",
+          "completed_by": "CIARAN"
+        },
+        {
+          "id": "2026-12-09:dishwasher",
+          "chore": "Dishwasher",
+          "frequency": "Recurring",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-09",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-10:dishwasher",
+          "chore": "Dishwasher",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-10",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-11:dishwasher",
+          "chore": "Dishwasher",
+          "frequency": "Recurring",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-11",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-12:dishwasher",
+          "chore": "Dishwasher",
+          "frequency": "Recurring",
+          "assigned_to": "CIARAN",
+          "scheduled_date": "2026-12-12",
+          "completed_at": null,
+          "completed_by": null
+        },
+        {
+          "id": "2026-12-13:dishwasher",
+          "chore": "Dishwasher",
+          "frequency": "Recurring",
+          "assigned_to": "MARY",
+          "scheduled_date": "2026-12-13",
+          "completed_at": null,
+          "completed_by": null
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+services:
+  little-house:
+    build: .
+    container_name: little-house
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      TZ: ${TZ:-Europe/Dublin}
+      DATA_DIR: /data
+      SCHEDULE_FILE: /config/schedule.json
+    volumes:
+      - ./data:/data
+      - ./config:/config:ro

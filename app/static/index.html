@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ef">
+  <title>Little House</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Little House home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m3.5 10 8.5-7 8.5 7v10.5h-6v-6h-5v6h-6z"/><path d="M8 9.5h.01M16 9.5h.01"/></svg></span>
+      <span>little house</span>
+    </a>
+    <div class="topbar-right">
+      <span class="local-label"><span class="live-dot"></span> Our home</span>
+      <div class="user-switch" role="group" aria-label="Choose your profile">
+        <button type="button" data-user="CIARAN">Ciaran</button>
+        <button type="button" data-user="MARY">Mary</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="welcome-row">
+      <div>
+        <p class="eyebrow" id="today-label">MONDAY, 8 DECEMBER</p>
+        <h1><span id="greeting">Good morning</span>, <span id="name">Ciaran</span><span class="wave">.</span></h1>
+        <p class="lede" id="intro">A little progress makes a lovely home.</p>
+      </div>
+      <div class="week-control" aria-label="Week navigation">
+        <button class="icon-button" id="previous-week" type="button" aria-label="Previous week"><svg viewBox="0 0 20 20"><path d="m12.5 4-6 6 6 6"/></svg></button>
+        <span id="week-label">This week</span>
+        <button class="icon-button" id="next-week" type="button" aria-label="Next week"><svg viewBox="0 0 20 20"><path d="m7.5 4 6 6-6 6"/></svg></button>
+      </div>
+    </section>
+
+    <section class="summary-grid" aria-label="Weekly progress">
+      <article class="summary-card progress-card">
+        <div class="summary-top"><span class="summary-label">Your week</span><span class="summary-icon icon-progress" aria-hidden="true">↗</span></div>
+        <div class="progress-line"><strong id="completed-count">0</strong><span>of <span id="assigned-count">0</span> chores done</span></div>
+        <div class="progress-track" role="progressbar" aria-label="Weekly chores completed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar"><span></span></div>
+        <div class="summary-foot"><span id="outstanding-count">0 left to do</span><span id="progress-percent">0%</span></div>
+      </article>
+      <article class="summary-card cooking-card">
+        <div class="summary-top"><span class="summary-label">Cooking</span><span class="summary-icon icon-cooking" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 8.5h12l-1 8H5zM3 6h14M7 3v3m6-3v3"/></svg></span></div>
+        <div class="cooking-progress"><strong id="cooking-count">0</strong><span class="target">/ 3</span><span class="cooking-copy">meals this week</span></div>
+        <div class="cook-dots" id="cook-dots" aria-label="Cooking progress"><span></span><span></span><span></span></div>
+        <div class="summary-foot"><span>Weekly target</span><span id="cooking-note">A good start</span></div>
+      </article>
+      <article class="summary-card household-card">
+        <div class="summary-top"><span class="summary-label">Around the house</span><span class="summary-icon icon-house" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m2.5 8.5 7.5-6 7.5 6v9h-5v-5h-5v5h-5z"/></svg></span></div>
+        <p class="household-copy"><strong id="household-done">0</strong> of <span id="household-total">0</span> chores completed</p>
+        <p class="household-small">Together, keeping things ticking.</p>
+        <div class="couple-avatars" aria-label="Ciaran and Mary"><span class="avatar avatar-ciaran">C</span><span class="avatar avatar-mary">M</span><span class="together-label">Ciaran <span>and</span> Mary</span></div>
+      </article>
+    </section>
+
+    <div class="content-grid">
+      <section class="today-panel panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow panel-kicker" id="today-kicker">THE DAY AHEAD</p><h2 id="today-heading">Today's chores <span class="count-pill" id="today-count">0</span></h2></div>
+          <span class="today-date" id="short-date"></span>
+        </div>
+        <div class="task-list" id="today-tasks" aria-live="polite"></div>
+        <div class="empty-state" id="today-empty" hidden>
+          <span class="empty-check" aria-hidden="true">✓</span>
+          <strong>Nothing on your list today</strong>
+          <span>Enjoy the breathing room.</span>
+        </div>
+        <p class="panel-note" id="today-note"></p>
+      </section>
+
+      <section class="activity-panel panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow panel-kicker">THE LITTLE WINS</p><h2>Activity</h2></div>
+          <span class="activity-total" id="activity-total">0 this week</span>
+        </div>
+        <div class="activity-list" id="activity-list" aria-live="polite"></div>
+        <div class="activity-empty" id="activity-empty" hidden>No completed chores just yet.<br><span>They'll show up here as you go.</span></div>
+      </section>
+    </div>
+
+    <section class="week-panel panel">
+      <div class="panel-heading week-heading">
+        <div><p class="eyebrow panel-kicker">A GENTLE PLAN</p><h2>This week's chores</h2></div>
+        <span class="week-readonly" id="week-readonly" hidden>Past week · read only</span>
+        <span class="schedule-hint" id="schedule-hint">Assign a chore if plans change</span>
+      </div>
+      <div class="week-board" id="week-board"></div>
+    </section>
+    <footer class="footer"><span>Made for the little things.</span><span id="timezone-label">Local household time</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
